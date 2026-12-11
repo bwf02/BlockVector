@@ -1,0 +1,13 @@
+build/
+*.o
+*.a
+*.so
+.DS_Store
+__pycache__/
+*.pyc
+.vscode/
+3rd/venom/
+3rd/cusparselt/
+artifacts/results/
+artifacts/*/drawio/
+*.drawio
